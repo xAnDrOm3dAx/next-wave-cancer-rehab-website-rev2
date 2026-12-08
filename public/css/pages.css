@@ -4,13 +4,13 @@
 
 .header-submark {
   display: flex;
-  justify-content: center;
+  justify-content: left;
   margin-bottom: var(--space-2xl);
 }
 
-@media (min-width: 48rem) {
+@media (max-width: 48rem) {
   .header-submark {
-    justify-content: flex-start;
+    display: none;
   }
 }
 
