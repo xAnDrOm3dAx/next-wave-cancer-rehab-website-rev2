@@ -8,7 +8,7 @@
   margin-bottom: var(--space-2xl);
 }
 
-@media (max-width: 48rem) {
+@media (max-width: 47.99rem) {
   .header-submark {
     display: none;
   }
